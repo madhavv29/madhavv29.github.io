@@ -22,5 +22,6 @@ window.GALLERY = [
   "san-diego-drive-2.jpg",
   "second-dam.jpg",
   "singapore-giant-trees.jpg",
+  "team-bugs-2210.jpg",
   "us-open.jpg"
 ];
